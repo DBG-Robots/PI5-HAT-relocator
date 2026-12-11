@@ -721,6 +721,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C42431788"
+			(at 46.355 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 45.72 69.85 0)
 			(hide yes)
@@ -803,6 +814,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part" "C124412"
+			(at 176.53 58.4199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 175.26 55.88 0)
 			(hide yes)
@@ -875,6 +897,17 @@
 		)
 		(property "Value" "Conn_01x02_Pin"
 			(at 156.845 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C42431788"
+			(at 156.845 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -965,6 +998,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part" "C124412"
+			(at 66.04 72.3899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 64.77 69.85 0)
 			(hide yes)
@@ -1047,6 +1091,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part" "C124412"
+			(at 229.87 73.6599 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 228.6 71.12 0)
 			(hide yes)
@@ -1119,6 +1174,17 @@
 		)
 		(property "Value" "Conn_01x02_Pin"
 			(at 103.505 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C42431788"
+			(at 103.505 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1207,6 +1273,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C42431788"
+			(at 46.355 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 45.72 55.88 0)
 			(hide yes)
@@ -1278,6 +1355,17 @@
 		)
 		(property "Value" "Conn_01x02_Pin"
 			(at 210.185 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C42431788"
+			(at 210.185 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1358,6 +1446,17 @@
 		)
 		(property "Value" "Conn_01x02_Pin"
 			(at 103.505 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C42431788"
+			(at 103.505 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1448,6 +1547,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part" "C124412"
+			(at 123.19 58.4199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 121.92 55.88 0)
 			(hide yes)
@@ -1520,6 +1630,17 @@
 		)
 		(property "Value" "Conn_01x02_Pin"
 			(at 156.845 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C42431788"
+			(at 156.845 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1610,6 +1731,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part" "C124412"
+			(at 229.87 58.4199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 228.6 55.88 0)
 			(hide yes)
@@ -1690,6 +1822,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "LCSC Part" "C124412"
+			(at 176.53 72.3899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
@@ -1774,6 +1917,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part" "C124412"
+			(at 123.19 72.3899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 121.92 69.85 0)
 			(hide yes)
@@ -1846,6 +2000,17 @@
 		)
 		(property "Value" "Conn_01x02_Pin"
 			(at 210.185 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C42431788"
+			(at 210.185 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1934,6 +2099,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "LCSC Part" "C124412"
+			(at 66.04 58.4199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
